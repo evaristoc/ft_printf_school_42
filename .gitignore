@@ -1,0 +1,18 @@
+#personal setups
+.vscode
+
+#virtual machine
+Vagrantfile
+.vagrant/
+*.log
+
+#changelog and todos
+TODO.md
+REFERENCES.md
+references/
+
+#test area
+unit_tests/
+*.o
+*.out
+libftTester/
